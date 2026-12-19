@@ -1,0 +1,15 @@
+2026-12-19T12:34:12.266245+00:00
+64 T 0.7811223211 gap other row 0.01212733 adjacent ratio / b_m 1.00256876 tangent min/max [0.7844376 2.0829428]
+128 T 0.7810363987 gap other row 0.01237238 adjacent ratio / b_m 1.00143596 tangent min/max [0.7827274 2.033351 ]
+256 T 0.7809764355 gap other row 0.01254347 adjacent ratio / b_m 1.00089177 tangent min/max [0.7819251 1.9843652]
+512 T 0.7809331113 gap other row 0.01266713 adjacent ratio / b_m 1.00061076 tangent min/max [0.7815233 1.9406602]
+1024 T 0.7809008714 gap other row 0.01275918 adjacent ratio / b_m 1.00045332 tangent min/max [0.7813062 1.9031416]
+2048 T 0.780876269 gap other row 0.01282943 adjacent ratio / b_m 1.00035715 tangent min/max [0.7811787 1.8713448]
+4096 T 0.7808570862 gap other row 0.01288423 adjacent ratio / b_m 1.00029332 tangent min/max [0.781097  1.8444242]
+pole comparison 128 simple/double relative errors [0.0673473 0.0392271]
+pole comparison 256 simple/double relative errors [0.0346163 0.0201807]
+pole comparison 512 simple/double relative errors [0.017556  0.0102383]
+pole comparison 1024 simple/double relative errors [0.0088416 0.005157 ]
+pole comparison 2048 simple/double relative errors [0.0044369 0.002588 ]
+pole comparison 4096 simple/double relative errors [0.0022225 0.0012964]
+2026-12-19T12:34:12.326748+00:00
